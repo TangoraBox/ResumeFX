@@ -7,8 +7,6 @@
 ResumeFX renders a JavaFX view of .json file that follows [jsonresume.org](https://jsonresume.org) standard and has the
 necessary configuration to be embedded in the web browser thanks to [JPro](https://www.jpro.one).
 
-You can view a production example with my own resume here: https://cv.tangorabox.com
-
 **The architecture style follows MVVM with minimal and very clean code thanks to the help of my 
 [own JavaFX micro-framework library](https://github.com/TangoraBox/ReactiveDeskFX).**
 
